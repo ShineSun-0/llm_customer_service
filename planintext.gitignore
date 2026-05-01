@@ -1,0 +1,13 @@
+# 模型文件
+models/
+*.bin
+*.pth
+*.pt
+*.onnx
+
+# 环境与缓存
+__pycache__/
+venv/
+.env
+logs/
+data/
